@@ -1,0 +1,11 @@
+package beginner.functions.functionsPractice
+import kotlin.math.PI
+
+class Exercise2 {
+
+    fun circleArea(radius: Int): Double = PI * radius * radius
+
+    fun main() {
+        println(circleArea(2)) // 12.566370614359172
+    }
+}
